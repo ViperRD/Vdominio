@@ -1,0 +1,2 @@
+# Vdominio
+Scrid Termux
